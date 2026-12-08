@@ -1,0 +1,13 @@
+# Question 4 – Personal Reflection
+
+If AI can write code, why am I still pursuing a degree in computer science?
+
+I believe artificial intelligence is going to become an integral part of the future of software engineering, and I want to be a part of that major change. Rather than viewing AI as a threat to my career, I view it as a progressive development in the technology industry that creates new opportunities for innovation, creativity, and problem-solving. Technology is constantly evolving, and I believe that being able to adapt to these changes is an important quality for any computer scientist.
+
+Throughout my college experience, AI has benefited me tremendously in learning how to code. It has helped me understand programming concepts, troubleshoot errors, and break down complicated problems into more manageable steps. Instead of spending hours struggling to understand a particular concept, I can use AI as an additional educational resource. However, I still need to understand the code, evaluate its accuracy, and recognize when something is incorrect.
+
+I have also witnessed the educational benefits of AI through my involvement with Google Developer Group at Howard University. As an executive board member, I have had opportunities to help create learning experiences that introduce students to artificial intelligence and its capabilities. AI makes technology more accessible to students who may not have extensive programming experience and encourages them to explore new areas of computer science.
+
+Throughout my Large Scale Programming course, I have also learned that software engineering involves much more than simply writing code. Understanding design patterns, testing, software architecture, maintainability, and object-oriented principles requires critical thinking and informed decision-making. AI can assist with these responsibilities, but developers must still understand the reasoning behind their decisions and take responsibility for the software they produce.
+
+Ultimately, I am not pursuing a computer science degree simply to learn how to write code. I am pursuing this degree to understand technology, solve meaningful problems, and contribute to the future of innovation. I want to be part of the generation of software engineers who learn how to responsibly integrate AI into their work rather than resist its advancement. I believe the future of software engineering will be shaped by people who understand both the capabilities and limitations of artificial intelligence, and I want to be one of those people.
